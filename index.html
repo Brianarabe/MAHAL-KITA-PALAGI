@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 7th Monthsary ❤️</title>
+
+<style>
+:root{
+  --pink1:#ff9a9e;
+  --pink2:#fecfef;
+  --accent:#ff4da6;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to top, var(--pink1), var(--pink2));
+  color:white;
+  overflow-x:hidden;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+/* ===== HEADER ===== */
+h1{
+  margin-top:25px;
+  font-size:clamp(22px,5vw,48px);
+  text-align:center;
+  animation: glow 2s infinite alternate;
+  padding:0 15px;
+}
+
+@keyframes glow{
+  from{ text-shadow:0 0 10px #fff; }
+  to{ text-shadow:0 0 25px var(--accent); }
+}
+
+/* ===== SLIDESHOW ===== */
+.slideshow-container{
+  width:95%;
+  max-width:800px;
+  margin:30px auto;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+  position:relative;
+}
+
+.slide{
+  display:none;
+}
+
+.slide img{
+  width:100%;
+  height:60vh;
+  max-height:600px;
+  object-fit:cover;
+}
+
+/* ===== BUTTON ===== */
+.love-btn{
+  margin:15px 0 30px;
+  padding:12px 30px;
+  border:none;
+  border-radius:30px;
+  background:var(--accent);
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.love-btn:hover{
+  transform:scale(1.05);
+}
+
+/* ===== POPUP ===== */
+.overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.5);
+  display:none;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  z-index:10;
+}
+
+.popup{
+  background:white;
+  color:var(--accent);
+  max-width:500px;
+  width:100%;
+  padding:25px;
+  border-radius:20px;
+  text-align:center;
+  animation: pop 0.4s ease;
+}
+
+@keyframes pop{
+  from{ transform:scale(0.7); opacity:0; }
+  to{ transform:scale(1); opacity:1; }
+}
+
+.popup button{
+  margin-top:15px;
+  padding:8px 20px;
+  border:none;
+  border-radius:20px;
+  background:var(--accent);
+  color:white;
+  cursor:pointer;
+}
+
+/* ===== PETALS ===== */
+.petal{
+  position:fixed;
+  width:20px;
+  height:20px;
+  pointer-events:none;
+  animation:fall linear forwards;
+  z-index:0;
+}
+
+@keyframes fall{
+  0%{ transform:translateY(-10vh) rotate(0deg); }
+  100%{ transform:translateY(110vh) rotate(360deg); }
+}
+
+/* ===== HEART EFFECT ===== */
+.heart{
+  position:fixed;
+  font-size:18px;
+  pointer-events:none;
+  animation:floatUp 1s linear forwards;
+}
+
+@keyframes floatUp{
+  to{
+    transform:translateY(-60px);
+    opacity:0;
+  }
+}
+
+/* ===== FOOTER ===== */
+footer{
+  margin-top:auto;
+  padding:15px;
+  font-size:14px;
+  text-align:center;
+}
+
+/* ===== RESPONSIVE BREAKPOINTS ===== */
+@media (max-width:600px){
+  .slide img{
+    height:50vh;
+  }
+}
+
+@media (min-width:1200px){
+  .slide img{
+    height:70vh;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy 7th Monthsary My Love ❤️</h1>
+
+<div class="slideshow-container" id="slider">
+  <div class="slide"><img src="1.png"></div>
+  <div class="slide"><img src="2.png"></div>
+  <div class="slide"><img src="3.png"></div>
+  <div class="slide"><img src="4.png"></div>
+  <div class="slide"><img src="5.png"></div>
+  <div class="slide"><img src="6.png"></div>
+  <div class="slide"><img src="7.png"></div>
+  <div class="slide"><img src="8.png"></div>
+  <div class="slide"><img src="9.png"></div>
+  <div class="slide"><img src="10.png"></div>
+</div>
+
+<button class="love-btn" onclick="openPopup()">💌 Open Love Letter</button>
+
+<div class="overlay" id="overlay">
+  <div class="popup">
+    <h2>MAHAL KO🤍</h2>
+    <p>
+Happy 7th monthsary, MAHAL KO 🤍<br><br>
+
+Seven months... sound short to some people, but for me, it’s been seven months of choosing you every single day. Even if... miles apart, even if... all we have are messages, calls, playing roblox tend our pot and late-night talks with sleep calls, what we share feels real, intentional, and deeply meaningful.<br><br>
+
+Being in an online relationship isn’t always easy. We don’t get to hold hands, hug when we miss each other, or see each other whenever we want. But despite the distance, you’ve become my comfort, my peace, and my favorite part of every single day. You taught me that love isn’t measured by physical closeness, but by consistency, effort, trust, and understanding.<br><br>
+
+I want you to know that my intentions with you are genuine. I’m not here just for the moments when it’s convenient or when things feel light and easy. I’m here for the long conversations, the misunderstandings we work through, the plans for the future, and the dreams we slowly build together. I love you not just for who you are now, but for who you’re becoming and I want to grow with you.<br><br>
+
+Thank you for choosing me too. Thank you for trusting me with your heart. No matter the distance, no matter the challenges, I will always choose you. I love you not just today, not just on our monthsary but always. MWAAAAAAAAAH!!! ❤️
+    </p>
+    <button onclick="closePopup()">Close</button>
+  </div>
+</div>
+
+<footer>I Love You Forever & Always 💕</footer>
+
+<audio id="bgMusic" loop>
+  <source src="hold on tight.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+/* ===== SLIDESHOW ===== */
+let index = 0;
+const slides = document.querySelectorAll(".slide");
+showSlides();
+
+function showSlides(){
+  slides.forEach(slide => slide.style.display="none");
+  index++;
+  if(index > slides.length) index = 1;
+  slides[index-1].style.display="block";
+  setTimeout(showSlides, 3000);
+}
+
+/* Swipe support */
+let startX = 0;
+document.getElementById("slider").addEventListener("touchstart", e=>{
+  startX = e.touches[0].clientX;
+});
+document.getElementById("slider").addEventListener("touchend", e=>{
+  let endX = e.changedTouches[0].clientX;
+  if(startX - endX > 50) nextSlide();
+  if(endX - startX > 50) prevSlide();
+});
+
+function nextSlide(){
+  index++;
+  if(index>slides.length) index=1;
+  updateSlide();
+}
+
+function prevSlide(){
+  index--;
+  if(index<1) index=slides.length;
+  updateSlide();
+}
+
+function updateSlide(){
+  slides.forEach(slide=>slide.style.display="none");
+  slides[index-1].style.display="block";
+}
+
+/* ===== POPUP ===== */
+function openPopup(){
+  document.getElementById("overlay").style.display="flex";
+}
+function closePopup(){
+  document.getElementById("overlay").style.display="none";
+}
+
+/* ===== PETALS ===== */
+function createPetal(){
+  const petal=document.createElement("div");
+  petal.classList.add("petal");
+  petal.innerHTML=`<svg viewBox="0 0 24 24" fill="pink">
+  <path d="M12 2C15 7 22 9 12 22C2 9 9 7 12 2Z"/></svg>`;
+  petal.style.left=Math.random()*100+"vw";
+  petal.style.animationDuration=(Math.random()*3+4)+"s";
+  document.body.appendChild(petal);
+  setTimeout(()=>petal.remove(),7000);
+}
+setInterval(createPetal,400);
+
+/* ===== HEART CLICK/TAP ===== */
+document.addEventListener("click", e=>{
+  const heart=document.createElement("div");
+  heart.classList.add("heart");
+  heart.style.left=e.clientX+"px";
+  heart.style.top=e.clientY+"px";
+  heart.innerHTML="💖";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),1000);
+});
+
+/* ===== MUSIC START ON FIRST INTERACTION ===== */
+document.body.addEventListener("click", ()=>{
+  document.getElementById("bgMusic").play();
+},{once:true});
+</script>
+
+</body>
+</html>
